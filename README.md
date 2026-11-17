@@ -27,4 +27,16 @@ Work sample for Renee Castillo, Director of Card Operations at Bear Down Bank: r
 
 Design choice: I used horizontal bars instead of a pie chart so Renee could compare the replacement groups and read the exact card counts and estimated costs. I highlighted the recommended batch in teal and repeated that color in the key numbers and recommendation box. During revision, I removed the annotation box because it repeated the headline and crowded the chart, and enlarged the chart labels after reviewing the draft PDF.
 
-Training completed: Nov 2, 2026
+Training completed: Nov 2, 2026.
+
+**Nov 16, 2026 · Product Pitch with Generative AI in Adobe Express**
+
+Pitch to Renee Castillo, Director of Card Operations at Bear Down Bank: approve a two-week first phase for Ba Hamid Analytics to validate the early-replacement batch and deliver a documented plan.
+
+[Pitch deck (PDF)](https://github.com/obahamid-mis/mis561-portfolio/blob/main/adobe/bahamid-product-pitch.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:29dd3c0b-a236-5a1e-a90c-635beae20f55?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+
+Toughest objection: "Why hire your firm when the work sample already identifies the cards?" Slide 6 answers this by defining the additional deliverables: documented selection rules, a checked cost worksheet, and a reusable planning process. Final approval remains with Card Operations.
+
+AI use: ChatGPT assisted with slide structure, design feedback, and identifying the strongest objection. Adobe Firefly Image 4 in Adobe Express generated the conceptual card illustrations for slides 1 and 2, Nov 16, 2026. 
+
+Training completed: Nov 16, 2026.
