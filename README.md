@@ -37,6 +37,6 @@ Pitch to Renee Castillo, Director of Card Operations at Bear Down Bank: approve 
 
 Toughest objection: "Why hire your firm when the work sample already identifies the cards?" Slide 6 answers this by defining the additional deliverables: documented selection rules, a checked cost worksheet, and a reusable planning process. Final approval remains with Card Operations.
 
-AI use: ChatGPT assisted with slide structure, design feedback, and identifying the strongest objection. Adobe Firefly Image 4 in Adobe Express generated the conceptual card illustrations for slides 1 and 2, Nov 16, 2026. 
+AI use: ChatGPT assisted with slide structure, design feedback, and identifying the strongest objection, Nov 16, 2026. Adobe Firefly Image 4 in Adobe Express generated the conceptual card illustrations for slides 1 and 2, Nov 16, 2026. 
 
 Training completed: Nov 16, 2026.
