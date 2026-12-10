@@ -40,9 +40,9 @@ I’m a University of Arizona student pursuing business analyst roles. I use Exc
 
 ## More Work
 
-- [Wildcat Rewards pilot analysis](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930787015330/ExploratoryDashboard) — An exploratory workbook comparing customer segments by the number and share of customers who met the course scenario’s pilot criteria.
-- [Card replacement infographic](adobe/bahamid-data-storytelling.pdf) — A one-page summary of the recommended batch, cost, and replacement windows.
-- [Card replacement project pitch](adobe/bahamid-product-pitch.pdf) — A proposal for a two-week first phase to validate the batch and document a repeatable replacement plan.
+- [Wildcat Rewards pilot analysis](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930787015330/ExploratoryDashboard) - An exploratory workbook comparing customer segments by the number and share of customers who met the course scenario’s pilot criteria.
+- [Card replacement infographic](adobe/bahamid-data-storytelling.pdf) - A one-page summary of the recommended batch, cost, and replacement windows.
+- [Card replacement project pitch](adobe/bahamid-product-pitch.pdf) - A proposal for a two-week first phase to validate the batch and document a repeatable replacement plan.
 
 ## Training and Credentials
 
