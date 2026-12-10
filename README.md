@@ -7,7 +7,7 @@ Projects Portfolio - MIS 561: Data Visualization. This will include the completi
 
 I’m a University of Arizona student pursuing business analyst roles. I use Excel to prepare and verify data and Tableau to communicate findings that support business decisions. My projects cover retail profitability, discount policy, and card operations.
 
-[Tableau Public](https://public.tableau.com/app/profile/osamah.ba.hamid) · [LinkedIn](PASTE_YOUR_LINKEDIN_URL_HERE)
+[Tableau Public](https://public.tableau.com/app/profile/osamah.ba.hamid) · [LinkedIn](www.linkedin.com/in/osamah-adel-ba-hamid)
 
 ## Featured Work
 
@@ -49,7 +49,7 @@ I’m a University of Arizona student pursuing business analyst roles. I use Exc
 
 ## Training and Credentials
 
-- **DataCamp:** Introduction to Power BI, Introduction to DAX in Power BI, and Data Visualization in Power BI. [Certificates](powerbi/) · [Power BI training story](https://public.tableau.com/views/PowerBITrainingCertifications_17906553248950/PowerBIStory)
+- **DataCamp:** Introduction to Power BI, Introduction to DAX in Power BI, and Data Visualization in Power BI. [Certificates](adobe) · [Power BI training story](https://public.tableau.com/views/PowerBITrainingCertifications_17906553248950/PowerBIStory)
 - **Adobe Express:** Data Storytelling and Product Pitch with Generative AI. [Adobe work and training](adobe/)
 
 ## How I Use AI
