@@ -49,7 +49,7 @@ I’m a University of Arizona student pursuing business analyst roles. I use Exc
 
 ## Training and Credentials
 
-- **DataCamp:** Introduction to Power BI, Introduction to DAX in Power BI, and Data Visualization in Power BI. [Certificates](adobe) · [Power BI training story](https://public.tableau.com/views/PowerBITrainingCertifications_17906553248950/PowerBIStory)
+- **DataCamp:** Introduction to Power BI, Introduction to DAX in Power BI, and Data Visualization in Power BI. [Certificates](power-bi) · [Power BI training story](https://public.tableau.com/views/PowerBITrainingCertifications_17906553248950/PowerBIStory)
 - **Adobe Express:** Data Storytelling and Product Pitch with Generative AI. [Adobe work and training](adobe/)
 
 ## How I Use AI
